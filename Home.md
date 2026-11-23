@@ -1,3 +1,8 @@
 Welcome to the mle-loaders wiki!
 
 This documentation can be used to find information about the Magic Lantern Loaders, utilities for loading Digital Workprints as well as Digital Playprints.
+
+# Build Status
+
+Actions CI for Ubuntu 24.04 LTS 64-bit:
+<a href="https://github.com/magic-lantern-studio/mle-loaders/actions/workflows/continuous-integration-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-loaders/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Build (Ubuntu 24.04)"></a>
