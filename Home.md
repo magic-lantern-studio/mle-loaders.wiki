@@ -6,5 +6,7 @@ This documentation can be used to find information about the Magic Lantern Loade
 
 # Build Status
 
-Actions CI for Ubuntu 24.04 LTS 64-bit:
+CI for Ubuntu 24.04 LTS 64-bit:
 <a href="https://github.com/magic-lantern-studio/mle-loaders/actions/workflows/continuous-integration-ubuntu-24.04.yml"><img src="https://github.com/magic-lantern-studio/mle-loaders/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Build (Ubuntu 24.04)"></a>
+
+Note that mle-loaders is not currently built as a separate library for Windows 11 platform.
