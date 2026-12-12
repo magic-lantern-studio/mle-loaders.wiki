@@ -4,6 +4,10 @@ Welcome to the mle-loaders wiki!
 
 This documentation can be used to find information about the Magic Lantern Loaders, utilities for loading Digital Workprints as well as Digital Playprints.
 
+## API Reference
+
+The [API reference](https://magic-lantern-studio.github.io/mle-loaders/) describes the public header of the loaders, libmlloaders. It is also available as Unix manual pages.
+
 # Build Status
 
 CI for Ubuntu 24.04 LTS 64-bit:
